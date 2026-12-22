@@ -79,7 +79,7 @@ jwt.secretKey: ${JWT_SECRET}
 
 app:
   frontend:
-    url: ${FRONTEND_URL}
+    url: ${APP_FRONTEND_URL}
   preview:
     domain: ${PREVIEW_DOMAIN}
     namespace: ${PREVIEW_NAMESPACE}
